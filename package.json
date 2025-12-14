@@ -1,0 +1,10 @@
+{
+  "name": "my-user-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "json-server db.json --watch --port 10000 --host 0.0.0.0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.0"
+  }
+}
