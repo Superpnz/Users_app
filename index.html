@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Form project</title>
+</head>
+<body>
+    <div class="container">
+        <section class="login-section">
+            <h1 class="title">Users App</h1>
+
+            <div class="form-block">
+                <form class="form" data-create-user-form>
+                    <div class="control-field">
+                        <label for="nameId" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="nameId" name="userName" required minlength="2" maxlength="16">
+                    </div>
+
+                    <div class="control-field">
+                        <label for="cityId" class="form-label">City</label>
+                        <input type="text" class="form-control" id="cityId" name="userCity" required minlength="2" maxlength="16">
+                    </div>
+
+                    <div class="control-field">
+                        <label for="emailId" class="form-label">Email</label>
+                        <input type="email" class="form-control form-control--email" id="emailId" name="userEmail" required>
+                    </div>
+
+                    <div class="control-field">
+                        <label for="imagesUrlId" class="form-label">Images</label>
+                        <select name="userImageUrl" id="imagesUrlId" class="form-control form-control--images" required>
+                            <option value="">Image URL</option>
+                            <hr>
+                            <option value="https://lapkins.ru/upload/iblock/155/1551a67206f254d7314425b17f1d57f1.jpg">Bull Terrier</option>
+                            <option value="https://images.prismic.io/doge/c5350e6d-97ac-4643-b8d4-abcb53c88e13_4-6.jpg?auto=compress,format&rect=149,0,381,381&w=456&h=456">American Bandog</option>
+                            <option value="https://capcitybullys.com/wp-content/uploads/2023/01/DSC03596.webp">American Bully</option>
+                            <option value="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR53gB-0GEFgKY18J6Dl3JHKDE_NvpRpc_0AQ&s">American Staffordshire Terrier</option>
+                            <option value="https://sobakovod.club/uploads/posts/2021-12/1638518194_1-sobakovod-club-p-sobaki-dogo-argentino-1.jpg">Dogo Argentino</option>
+                            <option value="https://bosguardboerboels.com/wp-content/uploads/2022/12/Yara1.jpg">Boerboel</option>
+                            <option value="https://zoogalaktika.ru/assets/images/pets/canis-familiaris/articles-str/Kanarskiy-dog.webp">Canary Dog</option>
+                            <option value="https://royal-groom.ru/sites/default/files/breed/kane-korso.jpg">Cane Corso</option>
+                            <option value="https://www.ekzotika.com/ekzotika_img/dogs/8.jpg">Pitbull</option>
+                            <option value="https://zoopt.ru/upload/webp/resize_cache/653/1148_560_1/0cbf050b3236224d10f184df56e68801.webp">Staffordshire Bull Terrier</option>
+                            <option value="https://i.pinimg.com/564x/7b/7e/52/7b7e52cf79f7d48a015117730757df69.jpg">Tosa Inu</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn">Create User</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <hr>
+
+    <div class="users-container" data-users-container></div>
+
+    <dialog class="edit-form-dialog" data-edit-user-form-dialog></dialog>
+</body>
+</html>
